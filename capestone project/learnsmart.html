@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  Online Learning Platform - "LearnSmart"
+  Semantic HTML5, accessible, and explained line-by-line with comments.
+-->
+<html lang="en">
+<head>
+  <!-- Declare character encoding so browser interprets text correctly -->
+  <meta charset="utf-8">
+
+  <!-- Make layout responsive on all devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Title shown in browser tab -->
+  <title>LearnSmart — Online Courses for Everyone</title>
+
+  <!-- Link external CSS (keeps styles separate from content for maintainability) -->
+  <link rel="stylesheet" href="stylee.css">
+
+  <!-- Import Google Font for nicer typography (optional but recommended) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Skip link for keyboard and screen-reader users to jump straight to main content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header: site branding and primary navigation -->
+  <header class="site-header" role="banner">
+    <!-- Brand: logo text (could be an image too) -->
+    <div class="brand" aria-label="LearnSmart logo">
+      <!-- Using span to style parts of brand differently if needed -->
+      <span class="brand-name">Learn<strong>Smart</strong></span>
+    </div>
+
+    <!-- Primary navigation inside a <nav> (semantic) -->
+    <nav class="primary-nav" role="navigation" aria-label="Primary navigation">
+      <!-- unordered list for nav items (lists are semantic for menus) -->
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO / BANNER SECTION -->
+  <section id="home" class="hero" aria-labelledby="hero-heading">
+    <!-- Heading describes purpose immediately (important for accessibility & SEO) -->
+    <div class="hero-content">
+      <h1 id="hero-heading">Learn the skills that shape your future</h1>
+      <p class="hero-sub">Interactive courses from industry experts — certificates, projects, and real-world experience.</p>
+      <!-- Primary call-to-action encourages the user to explore courses -->
+      <a href="#courses" class="btn btn-primary">Browse Courses</a>
+      <!-- Secondary action, less visual weight -->
+      <a href="#pricing" class="btn btn-secondary">See Pricing</a>
+    </div>
+    <!-- Decorative hero image (background handled in CSS) -->
+  </section>
+
+  <!-- MAIN content wrapper; id="main" for skip-link target -->
+  <main id="main" class="site-main" role="main">
+
+    <!-- COURSES GRID SECTION: semantic <section> with heading -->
+    <section id="courses" class="section section-courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <h2 id="courses-heading">Featured Courses</h2>
+
+        <!-- Grid of course cards implemented with CSS Grid -->
+        <div class="courses-grid" role="list">
+          <!-- Each course is an <article> because it is a standalone content piece -->
+          <article class="course-card" role="listitem" aria-labelledby="course1-title">
+            <!-- Course image with meaningful alt text -->
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/030/605/270/small_2x/close-up-hand-programmer-working-on-their-professional-development-types-on-a-laptop-computer-keyboard-coding-language-user-interface-on-screens-generative-ai-free-photo.jpeg" alt="Student coding on laptop" class="course-img">
+            <div class="card-body">
+              <h3 id="course1-title" class="course-title">Full-Stack Web Development</h3>
+              <p class="course-meta">12 weeks · Self-paced · Certificate</p>
+              <p class="course-desc">Build responsive websites and web apps using HTML, CSS, JavaScript and Node.js — projects included.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Learn More</button>
+                <button class="btn btn-primary">Enroll ₹8,499</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" role="listitem" aria-labelledby="course2-title">
+            <img src="https://thumbs.dreamstime.com/z/businessman-analyzing-graph-computer-businessman-looking-dashboard-analyzing-kpi-graph-computer-181423492.jpg" alt="Person analyzing charts on screen" class="course-img">
+            <div class="card-body">
+              <h3 id="course2-title" class="course-title">Data Science & Machine Learning</h3>
+              <p class="course-meta">16 weeks · Projects · Certificate</p>
+              <p class="course-desc">Learn Python, pandas, ML models and deploy machine learning solutions with hands-on labs.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Learn More</button>
+                <button class="btn btn-primary">Enroll ₹12,999</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" role="listitem" aria-labelledby="course3-title">
+            <img src="https://www.shutterstock.com/image-photo/ux-ui-designer-working-programming-260nw-2258613983.jpg" alt="Designer working on UI designs" class="course-img">
+            <div class="card-body">
+              <h3 id="course3-title" class="course-title">UI/UX Design Essentials</h3>
+              <p class="course-meta">8 weeks · Portfolio projects</p>
+              <p class="course-desc">Master user research, wireframing, prototyping, and visual design principles to craft delightful interfaces.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Learn More</button>
+                <button class="btn btn-primary">Enroll ₹6,499</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" role="listitem" aria-labelledby="course4-title">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.lGurYLfhDn3C5j3covHjkQHaE9?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Instructor teaching live session" class="course-img">
+            <div class="card-body">
+              <h3 id="course4-title" class="course-title">Digital Marketing Strategy</h3>
+              <p class="course-meta">6 weeks · Live sessions</p>
+              <p class="course-desc">Learn growth marketing, SEO, ads, analytics and create measurable campaigns that convert.</p>
+              <div class="card-actions">
+                <button class="btn btn-outline">Learn More</button>
+                <button class="btn btn-primary">Enroll ₹4,999</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING PLANS SECTION -->
+    <section id="pricing" class="section section-pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <h2 id="pricing-heading">Pricing Plans</h2>
+
+        <!-- Pricing card grid -->
+        <div class="pricing-grid">
+          <article class="pricing-card" aria-labelledby="plan1">
+            <h3 id="plan1">Starter</h3>
+            <p class="price">₹0 <span class="price-sub">/ month</span></p>
+            <ul class="features">
+              <li>Access to free courses</li>
+              <li>Community support</li>
+              <li>Limited projects</li>
+            </ul>
+            <button class="btn btn-primary">Get Started</button>
+          </article>
+
+          <article class="pricing-card featured" aria-labelledby="plan2">
+            <h3 id="plan2">Pro</h3>
+            <p class="price">₹999 <span class="price-sub">/ month</span></p>
+            <ul class="features">
+              <li>All Starter features</li>
+              <li>Premium courses</li>
+              <li>1:1 mentor calls</li>
+              <li>Certificate</li>
+            </ul>
+            <button class="btn btn-primary">Start Pro</button>
+          </article>
+
+          <article class="pricing-card" aria-labelledby="plan3">
+            <h3 id="plan3">Ultimate</h3>
+            <p class="price">₹1999 <span class="price-sub">/ month</span></p>
+            <ul class="features">
+              <li>All Pro features</li>
+              <li>Job assistance</li>
+              <li>Capstone project</li>
+            </ul>
+            <button class="btn btn-primary">Go Ultimate</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="section section-testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <h2 id="testimonials-heading">Student Testimonials</h2>
+        <!-- Use flexbox to place review cards -->
+        <div class="testimonial-list">
+          <blockquote class="testimonial">
+            <p>"LearnSmart's Full-Stack course helped me land my first developer job. Projects were the best part!"</p>
+            <cite>— Neha Gupta</cite>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>"The mentors were very supportive. The career coaching session really made a difference."</p>
+            <cite>— Aman Singh</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / ENROLLMENT FORM -->
+    <section id="contact" class="section section-contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Enroll / Contact Us</h2>
+
+        <!-- Form with labels and required attributes for accessibility and validation -->
+        <form class="contact-form" action="#" method="post" novalidate aria-label="Enrollment form">
+          <div class="form-row">
+            <label for="fullname">Full Name</label>
+            <input id="fullname" name="fullname" type="text" required placeholder="Your full name">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+          </div>
+
+          <div class="form-row">
+            <label for="course-select">Interested Course</label>
+            <select id="course-select" name="course">
+              <option value="fullstack">Full-Stack Web Development</option>
+              <option value="datasci">Data Science & ML</option>
+              <option value="uiux">UI/UX Design</option>
+              <option value="marketing">Digital Marketing</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message / Questions</label>
+            <textarea id="message" name="message" rows="4" placeholder="Type your query or message"></textarea>
+          </div>
+
+          <div class="form-row">
+            <!-- checkbox example for newsletter opt-in -->
+            <label class="checkbox-label">
+              <input type="checkbox" name="subscribe" checked>
+              Subscribe to course updates & newsletter
+            </label>
+          </div>
+
+          <div class="form-row">
+            <!-- Submit button (no JS required for static demonstration) -->
+            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- SITE FOOTER: contact links, social SVGs, copyright -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand-name">Learn<strong>Smart</strong></p>
+        <p class="small">Learn practical skills — anywhere, anytime.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social" aria-label="Social links">
+        <!-- Simple SVG icons; alt-like label via aria-label on anchors -->
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M..." /></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect /></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 LearnSmart • All rights reserved</p>
+    </div>
+  </footer>
+
+</body>
+</html>
